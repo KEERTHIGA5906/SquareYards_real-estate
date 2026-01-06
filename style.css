@@ -1,0 +1,153 @@
+form{
+    font-size: x-large;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 50%;
+    height: 60%;
+    margin-top: 40px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.services {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.service-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card h3 {
+  color: #1e88e5;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #555;
+  font-size: 15px;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f3f6fb;
+}
+
+.about-modern {
+  padding: 80px 20px;
+}
+
+.about-wrapper {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.tag {
+  display: inline-block;
+  color: #1e88e5;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.about-content p {
+  color: #555;
+  line-height: 1.8;
+  max-width: 450px;
+}
+
+/* Contact Cards */
+.contact-cards {
+  margin-top: 30px;
+  display: grid;
+  gap: 15px;
+}
+
+.contact-card {
+  background: #ffffff;
+  padding: 18px 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+}
+
+.contact-card i {
+  font-size: 22px;
+  color: #1e88e5;
+}
+
+.contact-card span {
+  font-size: 13px;
+  color: #888;
+}
+
+.contact-card a,
+.contact-card p {
+  margin: 0;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Map Card */
+.map-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: none;
+  border-radius: 18px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .map-card iframe {
+    min-height: 300px;
+  }
+}
